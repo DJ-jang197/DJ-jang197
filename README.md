@@ -12,4 +12,4 @@ I am a CS student at UWaterloo who is driven to design secure, reliable technolo
 ---
 
 
-Reach me via [LinkedIn](https://www.linkedin.com/in/daniel-jang197/)· Always open to collaborating on new things!
+Reach me via [LinkedIn](https://www.linkedin.com/in/daniel-jang197/). Always open to collaborating on new things!
