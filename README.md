@@ -2,10 +2,7 @@
 
 CS Student @ University of Waterloo | Aspiring Cybersecurity Analyst | SWE Enthusiast | Web Development & Design
 
-```txt
--  BCS Honours Co-op @ University of Waterloo (2025–2030)
--  Currently learning: embedded systems, full stack dev, cybersecurity
-```
+I am a CS student at UWaterloo who is driven to design secure, reliable technology. I am always exploring new ways to implement digital features into the everyday environment.
 
 
 ## 🛠️ Languages & Tools
